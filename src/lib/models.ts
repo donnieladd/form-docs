@@ -20,7 +20,7 @@ export const MODELS: ModelDef[] = [
     provider: "anthropic",
     envKey: "ANTHROPIC_API_KEY",
     modelEnv: "CLAUDE_MODEL",
-    defaultModel: "claude-3-5-sonnet-latest",
+    defaultModel: "claude-sonnet-5",
     baseURL: "https://api.anthropic.com/v1/messages",
   },
   {

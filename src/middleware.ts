@@ -22,8 +22,9 @@ export async function middleware(req: NextRequest) {
   const token = req.cookies.get(SESSION_COOKIE)?.value;
   const user = await verifySession(token);
 
-  // If already logged in and trying to access /login, redirect to /library
-  if (pathname === "/login" && user) {
+  // One-way door: once authenticated, the public landing (/) and /login are
+  // sealed off. Any attempt to go "back home" bounces forward to /library.
+  if ((pathname === "/login" || pathname === "/") && user) {
     const url = req.nextUrl.clone();
     url.pathname = "/library";
     url.searchParams.delete("next");

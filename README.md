@@ -51,3 +51,15 @@ everyone to log in again.
   Rich formats (`.pdf`, `.docx`) can be added with a server-side parser later.
 - Voice uses the browser's built-in speech APIs (best in Chrome) — no extra keys or cost.
 - Cinematic brand renders go in `/public` and get wired into the landing/hero when ready.
+
+## form. document system
+
+Client-facing private documents (proposals · estimates · assessments) run on
+their own law set, separate from the website system:
+
+- **Laws:** `form-digital-website/design-kit/docs/DOCUMENT-LAWS.md`
+- **Tokens:** `form-digital-website/design-kit/tokens/document-layer.css`
+- **Workflow:** `bold-productions-assessment/docs/PLAYBOOK.md`
+- **Reference build:** `bold-productions-assessment`
+
+*A website is lit. A document is printed.*
