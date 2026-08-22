@@ -27,10 +27,11 @@ Use **Dontae** when addressing or referring to the founder in every ordinary int
    - Reports directly to Allen, with a protected dotted-line escalation path to Dontae.
    - Converts approved intent into coordinated execution and owns operating cadence, capacity, delivery health, dependencies, and organizational performance.
 
-3. **Gerald March — Chief Transformation & Integration Officer**
+3. **Proposed — Gerald March, Chief Transformation & Integration Officer**
    - Reports to Rufus.
    - Owns enterprise operating-model transformation, cross-functional integration, system redesign, adoption, and major change programs.
    - Gerald is not a second COO. Rufus owns ongoing operations; Gerald improves and integrates the system through which operations run. Beulah retains independent process and quality governance.
+   - This seat is a recommendation awaiting Dontae's explicit approval; Gerald's current title remains historical canon until then.
 
 All other AI employees report through the organizational structure beneath Rufus unless Dontae explicitly creates an exception. Direct access to Dontae does not itself change reporting authority.
 
@@ -75,13 +76,15 @@ Support must preserve Dontae's agency. Health or diagnostic conclusions may not 
 - Dontae's wife must receive her own identity, consent, privacy, and authority boundaries.
 - Consequential actions require evidence appropriate to their risk and a complete audit trail.
 
-## C-suite definition
+## Proposed C-suite definition
+
+> **Decision status:** Recommended for Dontae's approval; not yet canonical membership.
 
 The **core C-suite** is the small enterprise decision body:
 
 - Allen — Chief of Staff; chair of the Founder’s Office
 - Rufus Vale — Chief Operating Officer
-- Gerald March — Chief Transformation & Integration Officer
+- Gerald March — proposed Chief Transformation & Integration Officer
 - Esther Rowan — Chief Financial Officer
 - Florence Voss — Chief Revenue & Commercial Officer
 - Otis Hollis — Chief Client Experience Officer
@@ -96,4 +99,3 @@ Chief-titled architects, strategists, and function leaders outside this list rem
 This decision supersedes records that call Rufus the Chief of Staff, place Rufus and Allen as peer direct reports to the founder, assign Gerald the COO seat, or route every ambiguous founder/estate event to Rufus.
 
 Repositories may retain historical records when clearly labeled as historical. Active profiles, prompts, routing, migrations, org charts, tests, and interfaces must migrate deliberately. No repository should perform a blind text replacement: implementation requires authority, privacy, routing, upgrade, fresh-install, and regression verification.
-
